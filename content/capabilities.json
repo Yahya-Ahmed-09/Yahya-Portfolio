@@ -1,0 +1,35 @@
+{
+  "_help": "visual: browser | bezier | cube | layers (animated illustration on each card).",
+  "label": "CAPABILITIES",
+  "title": [
+    { "text": "BUILDING THE WEB" },
+    { "text": "BEYOND STATIC SCREENS.", "outline": true }
+  ],
+  "countLabel": "SERVICES",
+  "items": [
+    {
+      "title": "Frontend Development", "lead": "INTERFACES", "visual": "browser",
+      "description": "Building responsive, maintainable and high-performance interfaces.",
+      "deliverables": ["Responsive layouts", "Component systems", "Performance audits", "Accessibility"],
+      "stack": ["REACT", "NEXT.JS", "TYPESCRIPT"]
+    },
+    {
+      "title": "Creative Development", "lead": "MOTION", "visual": "bezier",
+      "description": "Interactive websites combining code, animation and visual storytelling.",
+      "deliverables": ["Scroll storytelling", "Micro-interactions", "Page transitions", "Motion systems"],
+      "stack": ["GSAP", "LENIS", "FRAMER MOTION"]
+    },
+    {
+      "title": "3D Web Experiences", "lead": "WEBGL", "visual": "cube",
+      "description": "WebGL and Three.js experiences that add depth and interaction.",
+      "deliverables": ["Three.js scenes", "Custom shaders", "Product viewers", "WebGL optimisation"],
+      "stack": ["THREE.JS", "R3F", "GLSL"]
+    },
+    {
+      "title": "CMS Development", "lead": "CONTENT", "visual": "layers",
+      "description": "Flexible websites built around scalable content management systems.",
+      "deliverables": ["WordPress themes", "Headless CMS", "Content modelling", "Editor training"],
+      "stack": ["WORDPRESS", "HEADLESS CMS"]
+    }
+  ]
+}

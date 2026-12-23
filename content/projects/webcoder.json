@@ -1,0 +1,78 @@
+{
+  "_help": "Case-study content for /work/webcoders-australia. Card info (title, category, year, url, accent) comes from content/projects.json. Blocks render top-to-bottom; reorder, remove or add any. Types: text, image, gallery, list, stack, metrics, quote. A block with 'label' becomes a numbered chapter in the header ticker. Images: '/images/projects/webcoders-australia/xyz.jpg' or a URL; empty = placeholder. Recommended: 4-5 images per page.",
+  "summary": "A motion-led, editorial agency website for a Sydney digital studio, built to show the work, explain the process and turn visitors into project enquiries.",
+  "meta": [
+    { "label": "CLIENT", "value": "Webcoders Australia" },
+    { "label": "ROLE", "value": "UI Design & Frontend Development" },
+    { "label": "TIMELINE", "value": "2026" },
+    { "label": "SERVICES", "value": "Web Design, Motion, Responsive Build" }
+  ],
+  "cover": { "src": "/images/projects/webcoders/webcoder-process.jpg", "caption": "Homepage: cinematic video hero on desktop and mobile" },
+  "blocks": [
+    {
+      "type": "text", "label": "Overview",
+      "lead": "Webcoders Australia needed a website that sells their studio as well as their work does.",
+      "paragraphs": [
+        "Webcoders Australia is a Sydney-based digital agency offering web development, app development, UI/UX design, logo design and video animation for startups and growing businesses.",
+        "The brief was a premium, memorable agency site that builds trust in the first scroll and makes starting a project feel easy, from the hero all the way down to the contact form."
+      ]
+    },
+    { "type": "image", "src": "/images/projects/webcoders/webcoder-featured.jpg", "caption": "Featured Works: six client sites stack and flip as you scroll" },
+    {
+      "type": "text", "label": "Challenge", "title": "The website is the first portfolio piece.",
+      "paragraphs": [
+        "Prospects judge an agency by its own website before they look at anything else, so a template-looking site was not an option. It had to stand out in a crowded market while still feeling clear and professional.",
+        "The homepage also had to carry a lot of content: five service lines, a portfolio, a four-step process, testimonials, awards, pricing and FAQs. All of it had to work without overwhelming visitors, and the heavy motion had to stay smooth on desktop and usable on mobile."
+      ]
+    },
+    {
+      "type": "list", "label": "Approach", "title": "Key decisions",
+      "items": [
+        { "title": "Editorial chapter system", "text": "Every section opens with a numbered label (001 About Us, 002 Projects…), so a long homepage reads like chapters instead of a wall of blocks." },
+        { "title": "Scroll-driven storytelling", "text": "GSAP ScrollTrigger ties motion to reading: the portfolio stacks, the process timeline pins and headlines reveal as the visitor scrolls." },
+        { "title": "Proof before pricing", "text": "Work, process and testimonials come first; pricing and FAQs follow to answer objections right before the call to action." },
+        { "title": "Restrained, high-contrast palette", "text": "Signal red (#EE351D) on ink black and paper white, used sparingly so every 'Start a Project' button stands out." },
+        { "title": "Mobile layouts, not shrunk desktops", "text": "The portfolio stack, services list and bento grid each re-stack into dedicated mobile layouts." }
+      ]
+    },
+    {
+      "type": "gallery",
+      "images": [
+        { "src": "/images/projects/webcoders/webcoder-mobile-1.jpg", "caption": "Mobile: Featured Works stack" },
+        { "src": "/images/projects/webcoders/webcoder-mobile-2.jpg", "caption": "Mobile: Why choose us bento grid" }
+      ]
+    },
+    {
+      "type": "list", "label": "Highlights", "title": "What makes it work",
+      "items": [
+        { "title": "Cinematic hero", "text": "A background video with floating, tilted service tiles, a scrolling service ticker and an oversized Webcoders® Australia wordmark." },
+        { "title": "Pinned process timeline", "text": "Discovery, Planning, Development and Testing play out on a ruler-style progress bar as the page scrolls." },
+        { "title": "Interactive services list", "text": "Five services set as large type rows that light up on hover and link to anchored sections on the Services page." },
+        { "title": "Bento 'Why choose us' grid", "text": "Gradient testimonial card, team stats, a live-collaboration chat mock and a tech-stack tile in one compact grid." },
+        { "title": "Chat-style testimonials", "text": "Client reviews and agency replies presented as a conversation, followed by awards, three pricing tiers and an FAQ accordion." }
+      ]
+    },
+    { "type": "image", "src": "/images/projects/webcoders/webcoder-process.jpg", "caption": "Process: pinned four-step timeline" },
+    {
+      "type": "stack", "label": "Stack",
+      "items": [
+        { "name": "HTML5 & CSS3", "role": "Markup & styling" },
+        { "name": "PHP", "role": "Server-side scripting" },
+        { "name": "JavaScript & jQuery", "role": "Interactions" },
+        { "name": "GSAP 3", "role": "ScrollTrigger & SplitText motion" },
+        { "name": "Lenis", "role": "Smooth scrolling" },
+        { "name": "Custom form handler", "role": "Contact enquiries" },
+        { "name": "Cloudflare", "role": "CDN & security headers" }
+      ]
+    },
+    {
+      "type": "metrics", "label": "Scope", "note": "PROJECT AT A GLANCE",
+      "items": [
+        { "value": "6", "suffix": "", "label": "Pages designed & built" },
+        { "value": "13", "suffix": "", "label": "Homepage sections" },
+        { "value": "6", "suffix": "", "label": "Featured client projects" },
+        { "value": "5", "suffix": "", "label": "Service lines presented" }
+      ]
+    }
+  ]
+}

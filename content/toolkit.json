@@ -1,0 +1,152 @@
+
+{
+  "_help": "'group' = index into groups. proficiency is 1-10. On desktop the 3D drum fits any number of items.",
+  "label": "TOOLKIT",
+  "title": [
+    { "text": "TOOLS I USE" },
+    { "text": "TO BUILD THE WEB.", "outline": true }
+  ],
+  "groups": [
+    { "label": "LANGUAGES", "short": "LANG" },
+    { "label": "FRAMEWORKS & MOTION", "short": "FRAMEWORK" },
+    { "label": "TOOLS & PLATFORMS", "short": "TOOLS" }
+  ],
+  "items": [
+    {
+      "name": "HTML",
+      "description": "Semantic Web Structure",
+      "group": 0,
+      "proficiency": 9,
+      "since": "2023",
+      "usedIn": ["NOVA", "SYNTH"]
+    },
+    {
+      "name": "CSS",
+      "description": "Responsive Styling & Layouts",
+      "group": 0,
+      "proficiency": 9,
+      "since": "2023",
+      "usedIn": ["ARCHETYPE", "LUMEN"]
+    },
+    {
+      "name": "JavaScript",
+      "description": "Interactive Web Experiences",
+      "group": 0,
+      "proficiency": 9,
+      "since": "2023",
+      "usedIn": ["NOVA", "LUMEN"]
+    },
+    {
+      "name": "TypeScript",
+      "description": "Type-Safe Development",
+      "group": 0,
+      "proficiency": 8,
+      "since": "2023",
+      "usedIn": ["LUMEN", "SYNTH"]
+    },
+    {
+      "name": "Java",
+      "description": "Object-Oriented Programming",
+      "group": 0,
+      "proficiency": 7,
+      "since": "2024",
+      "usedIn": ["LUMEN", "SYNTH"]
+    },
+    {
+      "name": "PHP",
+      "description": "Server-Side Development",
+      "group": 0,
+      "proficiency": 7,
+      "since": "2023",
+      "usedIn": ["LUMEN", "SYNTH"]
+    },
+    {
+      "name": "React",
+      "description": "Component-Based UI Development",
+      "group": 1,
+      "proficiency": 7,
+      "since": "2024",
+      "usedIn": ["ARCHETYPE", "SYNTH"]
+    },
+    {
+      "name": "React Native",
+      "description": "Cross-Platform App Development",
+      "group": 1,
+      "proficiency": 7,
+      "since": "2024",
+      "usedIn": ["ARCHETYPE", "SYNTH"]
+    },
+    {
+      "name": "Next.js",
+      "description": "Full-Stack React Development",
+      "group": 1,
+      "proficiency": 7,
+      "since": "2024",
+      "usedIn": ["NOVA", "SYNTH"]
+    },
+    {
+  "name": "Node.js",
+  "description": "Server-Side JavaScript Runtime",
+  "group": 1,
+  "proficiency": 7,
+  "since": "2024",
+  "usedIn": ["NOVA", "SYNTH"]
+},
+{
+  "name": "Express.js",
+  "description": "Backend API Development",
+  "group": 1,
+  "proficiency": 7,
+  "since": "2025",
+  "usedIn": ["NOVA", "SYNTH"]
+},
+    {
+      "name": "Tailwind CSS",
+      "description": "Utility-First CSS Styling",
+      "group": 2,
+      "proficiency": 9,
+      "since": "2023",
+      "usedIn": ["SYNTH", "NOVA"]
+    },
+    {
+      "name": "WordPress",
+      "description": "Custom CMS Development",
+      "group": 2,
+      "proficiency": 9,
+      "since": "2023",
+      "usedIn": ["CMS SITES"]
+    },
+    {
+      "name": "Shopify",
+      "description": "E-Commerce Store Development",
+      "group": 2,
+      "proficiency": 8,
+      "since": "2023",
+      "usedIn": ["CMS SITES"]
+    },
+    {
+      "name": "Squarespace",
+      "description": "Website Building & Management",
+      "group": 2,
+      "proficiency": 8,
+      "since": "2024",
+      "usedIn": ["CMS SITES"]
+    },
+    {
+      "name": "Git",
+      "description": "Version Control & Collaboration",
+      "group": 2,
+      "proficiency": 8,
+      "since": "2020",
+      "usedIn": ["ALL PROJECTS"]
+    },
+    {
+      "name": "Figma",
+      "description": "UI/UX Design & Prototyping",
+      "group": 2,
+      "proficiency": 7,
+      "since": "2025",
+      "usedIn": ["ARCHETYPE", "LUMEN"]
+    }
+  ]
+}

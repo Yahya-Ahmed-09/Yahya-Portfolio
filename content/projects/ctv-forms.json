@@ -1,0 +1,86 @@
+{
+  "_help": "Case-study content for /work/ctv-forms. Card info (title, category, year, url, accent) comes from content/projects.json. Blocks render top-to-bottom; reorder, remove or add any. Types: text, image, gallery, list, stack, metrics, quote. A block with 'label' becomes a numbered chapter in the header ticker. Images: '/images/projects/ctv-forms-xyz.jpg' or a URL; empty = placeholder. Recommended: 4-5 images per page.",
+  "summary": "A drag-and-drop WordPress form builder with conditional logic and multi-step forms, extended by four add-ons for payments, newsletters, e-signatures and WooCommerce enquiries.",
+  "meta": [
+    { "label": "PRODUCT", "value": "CTV Forms + 4 add-ons" },
+    { "label": "ROLE", "value": "Product Design & Full-stack WordPress Development" },
+    { "label": "TIMELINE", "value": "2026" },
+    { "label": "SERVICES", "value": "Plugin Architecture, Payments, Integrations" }
+  ],
+  "cover": { "src": "/images/projects/ctv-forms/ctv-forms-cover.jpg", "caption": "Form builder, live multi-step form and the add-on ecosystem" },
+  "blocks": [
+    {
+      "type": "text", "label": "Overview",
+      "lead": "CTV Forms started as a contact-form builder and grew into a small platform: one core plugin and four add-ons that each handle a different business workflow.",
+      "paragraphs": [
+        "The core plugin gives WordPress admins a drag-and-drop builder with 25 field types, conditional logic, multi-step forms, entry management and direct SMTP delivery, with no extra plugins needed.",
+        "Everything beyond collecting data lives in separate add-ons: taking payments, syncing subscribers to email platforms, capturing signatures and turning WooCommerce products into enquiry-only listings. Sites install only what they need."
+      ]
+    },
+    { "type": "image", "src": "/images/projects/ctv-forms/ctv-forms-builder.jpg", "caption": "A conditional rule in the builder shows the 'Describe the service' field in the live multi-step form" },
+    {
+      "type": "text", "label": "Challenge", "title": "One form builder, five very different jobs.",
+      "paragraphs": [
+        "Clients kept asking for the same things on top of their forms: deposits and card payments, newsletter signups, signed agreements and 'enquire instead of buy' product pages. Off-the-shelf form plugins either locked these behind expensive tiers or needed WooCommerce for every payment.",
+        "The goal was to build it once, properly: a reliable core that never trusts the browser, plus independent add-ons that plug into it without forking the core."
+      ]
+    },
+    {
+      "type": "list", "label": "Core", "title": "The CTV Forms core",
+      "items": [
+        { "title": "Drag-and-drop builder", "text": "25 field types in five groups (basic, choice, date & time, advanced, layout) on a 12-column grid with Full, ½, ⅓, ⅔ and ¼ widths, field search and one-click duplicate." },
+        { "title": "Multi-rule conditional logic", "text": "Show or hide any field when all or any rules match (is, is not, contains, greater than, empty…). The rules are checked again on the server, so hidden fields can't be forced through." },
+        { "title": "Multi-step forms", "text": "Page Break fields split a form into named steps with a progress bar and Previous / Next navigation." },
+        { "title": "Entries & notifications", "text": "Entries are stored in custom tables with read/unread, starring and CSV export. Admin emails use merge tags, and customers can get a separate confirmation email." },
+        { "title": "Delivery & spam protection", "text": "Built-in SMTP settings with a test-email tool, honeypot spam protection, nonces, server-side validation and choice whitelisting on every submission." }
+      ]
+    },
+    {
+      "type": "gallery",
+      "images": [
+        { "src": "/images/projects/ctv-forms/ctv-forms-mobile-1.jpg", "caption": "Mobile: step 2 of the project enquiry form" },
+        { "src": "/images/projects/ctv-forms/ctv-forms-mobile-2.jpg", "caption": "Advanced Signature add-on: draw or type a signature" }
+      ]
+    },
+    {
+      "type": "list", "label": "Add-ons", "title": "Four add-ons, one API",
+      "items": [
+        { "title": "Payments", "text": "Stripe (Payment Element), PayPal (Orders v2), Square and offline payments without WooCommerce. Fixed, field, quantity, choice and user-defined pricing, fixed or percentage deposits, authorise/capture, full and partial refunds, and signed webhooks." },
+        { "title": "Newsletter Integrations", "text": "Mailchimp, Brevo, MailerLite, ActiveCampaign and custom webhooks. Multiple feeds per form with field mapping, consent gating, single or double opt-in, tags and conditions, all processed by a background queue with automatic retries." },
+        { "title": "Advanced Signature", "text": "Draw with a mouse, finger or stylus (smoothed strokes, undo/redo) or type with 13 signature styles. PNGs are stored in a separate table, served only to admins, and can be purged on a schedule." },
+        { "title": "WooCommerce Product Enquiries", "text": "Turns products into enquiry-only listings, shown as a popup, inline form, tab, accordion or shortcode. Targeting works by product, category and tag with overrides, and Add to Cart is removed and blocked server-side." }
+      ]
+    },
+    { "type": "image", "src": "/images/projects/ctv-forms/ctv-forms-addons.jpg", "caption": "Payment transactions, the newsletter job queue and a WooCommerce product enquiry" },
+    {
+      "type": "list", "label": "Approach", "title": "Engineering decisions",
+      "items": [
+        { "title": "Lean core, hook-based add-ons", "text": "The core exposes filters and actions (process integrations, entry created, submission response), so each add-on is its own plugin and the core stays small." },
+        { "title": "The server is the source of truth", "text": "Validation, conditional rules and payment amounts are recalculated on the server in integer minor units. The browser never decides what gets charged." },
+        { "title": "Payments bound to entries", "text": "An HMAC fingerprint of the submitted fields plus a one-time completion token, consumed atomically, ties each payment to exactly one entry. Idempotency keys and unique webhook event IDs prevent duplicates." },
+        { "title": "Secrets stay secret", "text": "Gateway and API credentials are encrypted at rest (Sodium secretbox, or AES-256-GCM via OpenSSL), never printed back into forms, and logs automatically redact tokens and card-like numbers." },
+        { "title": "Slow work happens later", "text": "Newsletter syncs run through a cron-driven queue with stale-lock recovery and a backoff of 5 min → 30 min → 2 h → 6 h, with job status and one-click retry in the admin." }
+      ]
+    },
+    {
+      "type": "stack", "label": "Stack",
+      "items": [
+        { "name": "PHP 7.4+", "role": "Plugin core & add-ons" },
+        { "name": "WordPress APIs", "role": "wpdb, WP-Cron, REST, admin-post" },
+        { "name": "JavaScript & jQuery UI", "role": "Builder & frontend" },
+        { "name": "Canvas & Pointer Events", "role": "Signature capture" },
+        { "name": "Stripe · PayPal · Square", "role": "Payment SDKs & webhooks" },
+        { "name": "Sodium / OpenSSL", "role": "Credential encryption" }
+      ]
+    },
+    {
+      "type": "metrics", "label": "Scope", "note": "PROJECT AT A GLANCE",
+      "items": [
+        { "value": "25", "suffix": "", "label": "Field types" },
+        { "value": "4", "suffix": "", "label": "Add-on plugins" },
+        { "value": "9", "suffix": "", "label": "Third-party integrations" },
+        { "value": "14.5", "suffix": "K", "label": "Lines of PHP, JS & CSS" }
+      ]
+    }
+  ]
+}

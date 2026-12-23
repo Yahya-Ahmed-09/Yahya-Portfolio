@@ -1,0 +1,25 @@
+{
+  "_help": "avatar: '/images/testimonials/name.jpg' (empty = initials). Client logo: '/images/clients/x.svg' (empty = name as text).",
+  "label": "TESTIMONIALS",
+  "title": [
+    { "text": "KIND WORDS FROM" },
+    { "text": "PEOPLE I BUILT FOR.", "outline": true }
+  ],
+  "aside": "04 CLIENTS / 2024 — 2026",
+  "autoplaySeconds": 7,
+  "items": [
+    { "quote": "Yahya transformed the initial concept into an experience that felt far beyond a traditional website.", "name": "Dummy Client", "role": "CREATIVE DIRECTOR — NOVA DIGITAL", "initials": "DC", "avatar": "" },
+    { "quote": "Clean code, a sharp eye for motion and calm communication from kickoff to launch. It felt like having a studio in-house.", "name": "Sara Malik", "role": "PRODUCT LEAD — SYNTH", "initials": "SM", "avatar": "" },
+    { "quote": "He took our 3D models and turned them into something visitors actually want to explore.", "name": "Omar Raza", "role": "FOUNDER — ARCHETYPE", "initials": "OR", "avatar": "" },
+    { "quote": "Every interaction was considered. The site feels fast, light and unmistakably ours.", "name": "Lena Hoff", "role": "BRAND DIRECTOR — LUMEN", "initials": "LH", "avatar": "" }
+  ],
+  "clientsLabel": "TRUSTED BY",
+  "clients": [
+    { "name": "Nova Digital", "logo": "" },
+    { "name": "Archetype", "logo": "" },
+    { "name": "Lumen Labs", "logo": "" },
+    { "name": "Synth Audio", "logo": "" },
+    { "name": "Orbit Co.", "logo": "" },
+    { "name": "Meridian", "logo": "" }
+  ]
+}

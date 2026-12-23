@@ -1,0 +1,17 @@
+{
+  "label": "ABOUT",
+  "title": [
+    { "text": "I TURN IDEAS" },
+    { "text": "INTO DIGITAL" },
+    { "text": "EXPERIENCES.", "outline": true }
+  ],
+  "aside": "Senior CMS & Frontend Developer",
+  "profileLabel": "(PROFILE)",
+  "statement": "I'm Yahya Ahmed, a Senior CMS & Frontend Developer focused on creating modern websites with strong visual design, clean development and meaningful interaction.",
+  "facts": [
+    { "label": "BASED IN", "value": "Pakistan" },
+    { "label": "FOCUS", "value": "Senior CMS & Frontend Development" },
+    { "label": "EXPERIENCE — YEARS", "value": "03", "suffix": "+", "counter": true },
+    { "label": "PROJECTS", "value": "40", "suffix": "+", "counter": true }
+  ]
+}

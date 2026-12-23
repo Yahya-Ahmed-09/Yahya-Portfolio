@@ -1,0 +1,14 @@
+{
+  "label": "EXPERIENCE",
+  "title": [
+    { "text": "A FEW NUMBERS" },
+    { "text": "BEHIND THE WORK.", "outline": true }
+  ],
+  "aside": "SINCE 2023",
+  "items": [
+    { "value": "03", "suffix": "+", "label": "YEARS EXPERIENCE" },
+    { "value": "40", "suffix": "+", "label": "PROJECTS COMPLETED" },
+    { "value": "20", "suffix": "+", "label": "HAPPY CLIENTS" },
+    { "value": "10", "suffix": "+", "label": "TECHNOLOGIES" }
+  ]
+}

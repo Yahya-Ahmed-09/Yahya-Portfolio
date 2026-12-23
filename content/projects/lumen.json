@@ -1,0 +1,41 @@
+{
+  "summary": "A platform for light-based installations, with a live shader playground for artists.",
+  "meta": [
+    { "label": "CLIENT", "value": "Lumen Labs" },
+    { "label": "ROLE", "value": "Frontend Development" },
+    { "label": "TIMELINE", "value": "8 weeks — 2025" },
+    { "label": "SERVICES", "value": "Platform, GLSL, UI" }
+  ],
+  "cover": { "src": "https://picsum.photos/seed/lumen-cover/2400/1350", "caption": "Shader playground — live preview" },
+  "blocks": [
+    {
+      "type": "text", "label": "Overview",
+      "lead": "Lumen gives light artists a browser-based studio to sketch, test and share installations.",
+      "paragraphs": ["Artists previously shared work as screen recordings. Lumen lets them publish live, editable pieces that run in any modern browser."]
+    },
+    {
+      "type": "list", "label": "Approach", "title": "What we built",
+      "items": [
+        { "title": "Live shader editor", "text": "GLSL edits compile on every keystroke with readable error messages." },
+        { "title": "Preset library", "text": "Artists start from tuned presets and save their own versions." },
+        { "title": "Share links", "text": "Every piece gets a link that opens straight into a full-screen viewer." }
+      ]
+    },
+    { "type": "image", "src": "https://picsum.photos/seed/lumen-wide/2400/1030", "caption": "Installation viewer" },
+    {
+      "type": "gallery",
+      "images": [
+        { "src": "https://picsum.photos/seed/lumen-g1/1200/1500", "caption": "Preset library" },
+        { "src": "https://picsum.photos/seed/lumen-g2/1200/1500", "caption": "Mobile viewer" }
+      ]
+    },
+    {
+      "type": "metrics", "label": "Results", "note": "FIRST 6 MONTHS",
+      "items": [
+        { "value": "3200", "suffix": "+", "label": "Pieces published" },
+        { "value": "12", "suffix": "ms", "label": "Average compile time" },
+        { "value": "74", "suffix": "%", "label": "Weekly returning artists" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "_help": "Case-study content for /work/ledgerpoint. Card info (title, category, year, url, accent) comes from content/projects.json. Blocks render top-to-bottom; reorder, remove or add any. Types: text, image, gallery, list, stack, metrics, quote. A block with 'label' becomes a numbered chapter in the header ticker. Images: '/images/projects/ledgerpoint-xyz.jpg' or a URL; empty = placeholder. Recommended: 4-5 images per page.",
+  "summary": "A cinematic, scroll-driven landing page for a book publishing service, with 3D scenes that show an author's journey from manuscript to bestseller.",
+  "meta": [
+    { "label": "CLIENT", "value": "LedgerPoint" },
+    { "label": "ROLE", "value": "UI Design & Frontend Development" },
+    { "label": "TIMELINE", "value": "2026" },
+    { "label": "SERVICES", "value": "Web Design, WebGL, Motion" }
+  ],
+  "cover": { "src": "/images/projects/ledgerpoint/ledgerpoint-cover.jpg", "caption": "Homepage: 3D author-dashboard hero on desktop and mobile" },
+  "blocks": [
+    {
+      "type": "text", "label": "Overview",
+      "lead": "LedgerPoint helps authors turn a finished manuscript into a published book, and the website had to make that journey feel effortless.",
+      "paragraphs": [
+        "LedgerPoint offers editing, cover design, formatting, distribution, marketing and audiobook production for independent authors, with fixed-price packages and a dashboard to track sales.",
+        "The goal was a single landing page that explains the whole service through motion: show the problem, show the process, prove the reach, then make booking a free consultation the obvious next step."
+      ]
+    },
+    { "type": "image", "src": "/images/projects/ledgerpoint/ledgerpoint-story.jpg", "caption": "Pinned chapter: the problem cards hand over to the solution" },
+    {
+      "type": "text", "label": "Challenge", "title": "Publishing is complicated. The website couldn't be.",
+      "paragraphs": [
+        "Self-publishing involves editing, ISBNs, formatting, cover files, retailers and royalties. First-time authors find it overwhelming, so the page had to explain six services, a four-step process and three packages without feeling like a manual.",
+        "It also had to win trust from people about to spend thousands on their book. That meant showing real outcomes like stores, sales tracking and rights, not just making promises."
+      ]
+    },
+    {
+      "type": "list", "label": "Approach", "title": "Key decisions",
+      "items": [
+        { "title": "Scroll as a story", "text": "The page is built as numbered chapters (01 The Problem → 12 Get Started). Pinned GSAP ScrollTrigger scenes walk the visitor from pain points to the solution." },
+        { "title": "Show the product, not stock photos", "text": "A 3D phone running an author dashboard and a 3D book replace generic imagery, so visitors see what they get from the first screen." },
+        { "title": "Make reach tangible", "text": "Twelve retailers orbit a glowing core in a Three.js scene visitors can drag and hover, which turns '40,000+ retailers' into something you can explore." },
+        { "title": "One calm, dark palette", "text": "Deep navy with a single emerald accent (#10B981), off-white type and small amber, coral and blue status colours. It reads premium and keeps every CTA obvious." },
+        { "title": "Details that build trust", "text": "Transparent pricing with a single/series toggle, eight author testimonials, a seven-question FAQ and a '100% of your rights' message repeated where doubts appear." }
+      ]
+    },
+    {
+      "type": "gallery",
+      "images": [
+        { "src": "/images/projects/ledgerpoint/ledgerpoint-mobile-1.jpg", "caption": "Mobile: hero and 3D dashboard scene" },
+        { "src": "/images/projects/ledgerpoint/ledgerpoint-mobile-2.jpg", "caption": "Mobile: the solution chapter" }
+      ]
+    },
+    {
+      "type": "list", "label": "Highlights", "title": "What makes it work",
+      "items": [
+        { "title": "'Typesetting' preloader", "text": "A mono counter runs from Draft to Published as the page loads, setting the publishing theme before the page appears." },
+        { "title": "Pinned live dashboard", "text": "Copies sold, royalties and reviews take turns as the visitor scrolls, each one lighting up its part of an animated dashboard UI." },
+        { "title": "3D distribution orbit", "text": "Retail and audio partners circle the LedgerPoint core in WebGL, with drag-to-rotate and hover states on every logo." },
+        { "title": "Bento 'Why us' grid", "text": "Six cards with micro-animations (a lock, a manager avatar, a live sparkline, a QA checklist) make each benefit visual." },
+        { "title": "Polish everywhere", "text": "Rolling odometer stats, a tilted 3D testimonial carousel, a floating pill navigation, a reading-progress meter and a light/dark theme switch." }
+      ]
+    },
+    { "type": "image", "src": "/images/projects/ledgerpoint/ledgerpoint-dashboard.jpg", "caption": "Live sales dashboard and the 3D distribution orbit" },
+    {
+      "type": "stack", "label": "Stack",
+      "items": [
+        { "name": "Next.js", "role": "Framework (App Router)" },
+        { "name": "Three.js", "role": "WebGL scenes & post-processing" },
+        { "name": "GSAP 3", "role": "ScrollTrigger chapters & motion" },
+        { "name": "Lenis", "role": "Smooth scrolling" },
+        { "name": "Space Grotesk · Inter · JetBrains Mono", "role": "Typography" },
+        { "name": "Vercel", "role": "Hosting" }
+      ]
+    },
+    {
+      "type": "metrics", "label": "Scope", "note": "PROJECT AT A GLANCE",
+      "items": [
+        { "value": "13", "suffix": "", "label": "Homepage sections" },
+        { "value": "6", "suffix": "", "label": "Services explained" },
+        { "value": "12", "suffix": "", "label": "Retailers in the 3D orbit" },
+        { "value": "3", "suffix": "", "label": "Pricing packages" }
+      ]
+    }
+  ]
+}

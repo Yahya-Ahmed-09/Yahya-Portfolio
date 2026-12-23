@@ -1,0 +1,69 @@
+{
+  "_help": "Case-study content for /work/nova. Card info (title, category, year, url, accent) comes from content/projects.json. Blocks render top-to-bottom; reorder, remove or add any. Types: text, image, gallery, list, stack, metrics, quote. A block with 'label' becomes a numbered chapter in the header ticker. Images: '/images/projects/nova/xyz.jpg' or a URL; empty = placeholder. Recommended: 4-5 images per page.",
+  "summary": "A WebGL-driven agency site where each case study unfolds as a scroll-controlled scene.",
+  "meta": [
+    { "label": "CLIENT", "value": "Nova Digital" },
+    { "label": "ROLE", "value": "Frontend & Creative Development" },
+    { "label": "TIMELINE", "value": "10 weeks — 2026" },
+    { "label": "SERVICES", "value": "WebGL, Motion, CMS" }
+  ],
+  "cover": { "src": "https://picsum.photos/seed/nova-cover/2400/1350", "caption": "Homepage — scroll-driven hero scene" },
+  "blocks": [
+    {
+      "type": "text", "label": "Overview",
+      "lead": "Nova needed a website that felt like their work: bold, cinematic and hard to scroll past.",
+      "paragraphs": [
+        "Nova Digital is a creative agency working with technology and lifestyle brands. Their old site was a static grid of thumbnails that undersold the motion work they are known for.",
+        "The goal was a portfolio that behaves like one of their campaigns, while staying fast and easy for the team to update."
+      ]
+    },
+    { "type": "image", "src": "https://picsum.photos/seed/nova-wide/2400/1030", "caption": "Case study template — chapter transitions" },
+    {
+      "type": "text", "label": "Challenge", "title": "Twelve case studies, one continuous story.",
+      "paragraphs": [
+        "Each project had its own art direction, but the site had to feel like a single experience. Loading a separate 3D scene per project would have been slow and visually disconnected.",
+        "The content team also needed to publish new work without touching code."
+      ]
+    },
+    {
+      "type": "list", "label": "Approach", "title": "Key decisions",
+      "items": [
+        { "title": "One shared WebGL canvas", "text": "A single Three.js scene persists across routes. Projects change materials and camera paths instead of reloading." },
+        { "title": "Scroll as a timeline", "text": "Every chapter maps to a section of the scroll, so motion is always tied to what the visitor is reading." },
+        { "title": "Headless CMS", "text": "Case studies are built from reusable content blocks the team can reorder in the CMS." },
+        { "title": "Performance budget", "text": "Textures are compressed, geometry is instanced and the frame rate is capped on low-power devices." }
+      ]
+    },
+    {
+      "type": "gallery",
+      "images": [
+        { "src": "https://picsum.photos/seed/nova-g1/1200/1500", "caption": "Project index — hover states" },
+        { "src": "https://picsum.photos/seed/nova-g2/1200/1500", "caption": "Mobile case study" }
+      ]
+    },
+    {
+      "type": "stack", "label": "Stack",
+      "items": [
+        { "name": "Next.js", "role": "Framework" },
+        { "name": "Three.js", "role": "WebGL scene" },
+        { "name": "GSAP", "role": "Motion" },
+        { "name": "Sanity", "role": "Headless CMS" },
+        { "name": "Vercel", "role": "Hosting" }
+      ]
+    },
+    {
+      "type": "metrics", "label": "Results", "note": "MEASURED AFTER LAUNCH",
+      "items": [
+        { "value": "98", "suffix": "", "label": "Lighthouse performance" },
+        { "value": "2.4", "suffix": "×", "label": "Time on site" },
+        { "value": "41", "suffix": "%", "label": "More enquiries" },
+        { "value": "60", "suffix": "fps", "label": "On modern devices" }
+      ]
+    },
+    {
+      "type": "quote",
+      "text": "Yahya transformed the initial concept into an experience that felt far beyond a traditional website.",
+      "name": "Dummy Client", "role": "Creative Director — Nova Digital", "initials": "DC", "avatar": ""
+    }
+  ]
+}

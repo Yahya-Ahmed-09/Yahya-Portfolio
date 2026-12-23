@@ -1,0 +1,17 @@
+{
+  "label": "PROCESS",
+  "title": [
+    { "text": "FROM FIRST IDEA" },
+    { "text": "TO FINAL PIXEL.", "outline": true }
+  ],
+  "timelineLabel": "TIMELINE",
+  "deliverablesLabel": "DELIVERABLES",
+  "steps": [
+    { "title": "Discover", "description": "Understanding the idea, goals and audience.", "week": "WEEK 01", "deliverables": ["Brief", "Research", "Goals"] },
+    { "title": "Define", "description": "Building the visual and technical direction.", "week": "WEEK 01 — 02", "deliverables": ["Sitemap", "Tech stack", "Moodboard"] },
+    { "title": "Design", "description": "Creating the interface and interaction system.", "week": "WEEK 02 — 04", "deliverables": ["Wireframes", "UI system", "Prototype"] },
+    { "title": "Develop", "description": "Turning the experience into production-ready code.", "week": "WEEK 04 — 07", "deliverables": ["Components", "Animations", "CMS"] },
+    { "title": "Refine", "description": "Testing performance, animation and responsiveness.", "week": "WEEK 07 — 08", "deliverables": ["Performance", "QA", "Accessibility"] },
+    { "title": "Launch", "description": "Delivering the final polished experience.", "week": "WEEK 08", "deliverables": ["Deploy", "Analytics", "Handover"] }
+  ]
+}

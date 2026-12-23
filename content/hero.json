@@ -1,0 +1,11 @@
+{
+  "firstName": "YAHYA",
+  "lastName": "AHMED",
+  "eyebrow": "(FRONTEND DEVELOPER / CREATIVE CODER)",
+  "intro": "I build modern digital experiences where thoughtful design, motion and frontend technology come together.",
+  "primaryCta": { "label": "Explore my work", "icon": "↓", "target": "work" },
+  "secondaryCta": { "label": "Let's talk", "icon": "↗", "target": "contact" },
+  "meta": ["BASED IN PAKISTAN", "AVAILABLE WORLDWIDE"],
+  "metaHighlight": "PORTFOLIO — 2026",
+  "scrollCue": "SCROLL TO EXPLORE"
+}

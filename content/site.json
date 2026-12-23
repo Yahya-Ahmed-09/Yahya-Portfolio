@@ -1,0 +1,32 @@
+{
+  "name": "Yahya Ahmed",
+  "role": "Senior CMS & Frontend Developer",
+  "email": "yahyaumer321@gmail.com",
+  "location": "BASED IN PAKISTAN",
+  "availability": "AVAILABLE WORLDWIDE",
+  "meta": {
+    "title": "Yahya Ahmed — Senior CMS & Frontend Developer",
+    "description": "Frontend developer building modern, interactive web experiences with React, Next.js, Three.js and motion."
+  },
+  "menu": [
+    { "label": "About", "target": "about" },
+    { "label": "Work", "target": "work" },
+    { "label": "Toolkit", "target": "skills" },
+    { "label": "Capabilities", "target": "capabilities" },
+    { "label": "Process", "target": "process" },
+    { "label": "Contact", "target": "contact" }
+  ],
+  "socials": [
+    { "label": "LinkedIn", "url": "https://linkedin.com/in/yahya-ahmed" },
+    { "label": "GitHub", "url": "https://github.com/yahya-ahmed" },
+    { "label": "Instagram", "url": "https://instagram.com/yahya.dev" },
+    { "label": "Dribbble", "url": "https://dribbble.com/yahya-ahmed" }
+  ],
+  "menuOverlay": {
+    "connectLabel": "CONNECT"
+  },
+  "settings": {
+    "particleMood": "Electric",
+    "particleGlow": "Soft"
+  }
+}

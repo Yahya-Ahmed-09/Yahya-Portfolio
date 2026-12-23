@@ -1,0 +1,104 @@
+{
+  "_help": "mode: 'page' = case study on this site at /work/<slug> (details in content/projects/<slug>.json). mode: 'external' = card opens 'url' in a new tab. image = card/preview image ('/images/projects/x.jpg' or a URL; empty = placeholder). tone = page tint while the card is on screen.",
+  "label": "SELECTED WORK",
+  "title": [
+    {
+      "text": "PROJECTS THAT"
+    },
+    {
+      "text": "SPEAK THROUGH",
+      "outline": true
+    },
+    {
+      "text": "INTERACTION."
+    }
+  ],
+  "aside": "04 CASES / 2025 — 2026",
+  "items": [
+    {
+      "slug": "nova",
+      "mode": "page",
+      "url": "https://nova-digital.example",
+      "number": "01",
+      "title": "NOVA",
+      "name": "Nova Digital",
+      "category": "Interactive Agency Website",
+      "year": "2026",
+      "stack": "Next.js · Three.js · GSAP",
+      "description": "A WebGL-driven agency site where each case study unfolds as a scroll-controlled scene.",
+      "image": "https://picsum.photos/seed/nova-card/1600/1000",
+      "accent": "77,124,254",
+      "tone": [
+        7,
+        10,
+        24
+      ]
+    },
+    {
+      "slug": "webcoder",
+      "mode": "page",
+      "url": "https://webcodersaustralia.com",
+      "number": "02",
+      "title": "WEBCODERS",
+      "name": "Webcoders Australia",
+      "category": "Digital Agency Website",
+      "year": "2026",
+      "stack": "GSAP · Lenis · JavaScript",
+      "description": "A motion-led, editorial agency website for a Sydney studio, built to show the work and turn visitors into enquiries.",
+      "image": "/images/projects/webcoders/Webcoders-Australia-cover.jpg",
+      "accent": "238,53,29",
+      "tone": [20, 8, 6]
+    },
+    {
+      "slug": "ledgerpoint",
+      "mode": "page",
+      "url": "https://ledgerpoint-eosin.vercel.app",
+      "number": "03",
+      "title": "LEDGERPOINT",
+      "name": "LedgerPoint",
+      "category": "Book Publishing Platform",
+      "year": "2026",
+      "stack": "Next.js · Three.js · GSAP",
+      "description": "A cinematic, scroll-driven landing page for a book publishing service, with 3D scenes from manuscript to bestseller.",
+      "image": "/images/projects/ledgerpoint/ledgerpoint-card.jpg",
+      "accent": "16,185,129",
+      "tone": [7, 16, 13]
+    },
+    {
+  "slug": "ctv-forms",
+  "mode": "page",
+  "url": "",
+  "number": "04",
+  "title": "CTV FORMS",
+  "name": "CTV Forms",
+  "category": "WordPress Plugin & Add-ons",
+  "year": "2026",
+  "stack": "PHP · JavaScript · WordPress",
+  "description": "A drag-and-drop WordPress form builder with conditional logic, extended by add-ons for payments, newsletters, signatures and WooCommerce.",
+  "image": "/images/projects/ctv-forms/ctv-forms-card.jpg",
+  "accent": "79,139,255",
+  "tone": [6, 9, 20]
+},
+    {
+      "slug": "synth",
+      "mode": "external",
+      "url": "https://synth.example",
+      "number": "05",
+      "title": "SYNTH",
+      "name": "Synth",
+      "category": "Digital Product Experience",
+      "year": "2025",
+      "stack": "Next.js · Framer Motion",
+      "description": "Launch site for a modular synthesiser with sound-reactive, interactive product views.",
+      "image": "https://picsum.photos/seed/synth-card/1600/1000",
+      "accent": "69,230,255",
+      "tone": [
+        5,
+        15,
+        19
+      ]
+    }
+  ],
+  "ctaPage": "VIEW CASE STUDY",
+  "ctaExternal": "VISIT SITE"
+}
