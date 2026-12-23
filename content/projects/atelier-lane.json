@@ -1,0 +1,82 @@
+{
+  "_help": "Case-study content for /work/atelier-lane. Card info (title, category, year, url, accent) comes from content/projects.json. Blocks render top-to-bottom; reorder, remove or add any. Types: text, image, gallery, list, stack, metrics, quote. A block with 'label' becomes a numbered chapter in the header ticker. Images: '/images/projects/atelier-lane-xyz.jpg' or a URL; empty = placeholder. Recommended: 4-5 images per page.",
+  "summary": "A custom full-stack e-commerce build for an everyday fashion boutique: an editorial Next.js storefront on top of its own Express and PostgreSQL commerce API.",
+  "meta": [
+    { "label": "PROJECT", "value": "Atelier Lane (concept boutique)" },
+    { "label": "ROLE", "value": "Design, Frontend & Backend Development" },
+    { "label": "TIMELINE", "value": "2026" },
+    { "label": "SERVICES", "value": "E-commerce, UI Design, API & Database" }
+  ],
+  "cover": { "src": "/images/projects/atelier-lane/atelier-lane-cover.jpg", "caption": "Homepage hero on desktop and mobile" },
+  "blocks": [
+    {
+      "type": "text", "label": "Overview",
+      "lead": "Atelier Lane is a custom online store for an imagined neighbourhood boutique, built from the ground up instead of on Shopify or WooCommerce.",
+      "paragraphs": [
+        "The storefront covers the whole shopping journey: an editorial homepage, the collection with search and filters, product pages, a saved bag, checkout, guest order tracking and a full customer account. It also includes content pages such as the style journal, lookbook, visit, FAQs, size guide and store policies.",
+        "Behind it sits the shop's own commerce API, with an Express server and a PostgreSQL database for products, stock, carts, orders, returns, customers and staff. A demo mode lets anyone explore the whole flow with sample data and no real payments."
+      ]
+    },
+    { "type": "image", "src": "/images/projects/atelier-lane/atelier-lane-shopping.jpg", "caption": "From choosing a colour and size to a saved bag" },
+    {
+      "type": "text", "label": "Challenge", "title": "A boutique feel, with real store operations underneath.",
+      "paragraphs": [
+        "Small fashion brands want their store to feel personal and editorial, not like a template. But they still need the hard parts of e-commerce to work: variants by colour and size, stock that never oversells, delivery and in-store pickup, returns, refunds and staff who can safely manage it all.",
+        "The goal was to design both halves together: a calm, magazine-like storefront, and an API that treats sessions, payments and stock with the care a real shop needs."
+      ]
+    },
+    {
+      "type": "list", "label": "Approach", "title": "Key decisions",
+      "items": [
+        { "title": "Own the commerce layer", "text": "A custom Express API under /api/v1 with PostgreSQL handles the catalogue, cart, wishlist, checkout quotes, orders, returns and accounts, so the brand isn't limited by a platform's templates or fees." },
+        { "title": "Safe writes by default", "text": "The storefront talks to the API with cookie-based sessions. Every write sends a CSRF token, and every POST carries an Idempotency-Key, so a double click or a retry can't place the same order twice." },
+        { "title": "Quote before you pay", "text": "Delivery, discounts and tax are calculated by the API at checkout, with Stripe for payments and refunds and a choice between delivery and in-store pickup." },
+        { "title": "Accounts that do real work", "text": "Customers can register, verify their email, reset a password, manage addresses, change their password and sign out other sessions. Guests can follow an order with their email and order reference." },
+        { "title": "Staff access, locked down", "text": "Staff join by invite and sign in with an authenticator code, with permissions and an audit log on the admin side." },
+        { "title": "A demo that tells the truth", "text": "A demo-mode switch serves sample data, and the site says so everywhere: 'Interactive demo · No real payments', sample reviews are labelled, and the demo account resets on reload." }
+      ]
+    },
+    { "type": "image", "src": "/images/projects/atelier-lane/atelier-lane-backend.jpg", "caption": "The storefront's API client, and how the storefront, API, database and payments connect" },
+    {
+      "type": "gallery",
+      "images": [
+        { "src": "/images/projects/atelier-lane/atelier-lane-mobile-1.jpg", "caption": "Mobile: swipeable filters and quick add from the product grid" },
+        { "src": "/images/projects/atelier-lane/atelier-lane-mobile-2.jpg", "caption": "Mobile: the bag with quantity steppers and subtotal" }
+      ]
+    },
+    {
+      "type": "list", "label": "Highlights", "title": "What's in the store",
+      "items": [
+        { "title": "Editorial homepage", "text": "Eleven sections: a split hero, shop by category, a filterable 'Just arrived' grid, the Slow Weekend edit, favourites, a shop-the-look outfit builder, the boutique story, in-store visit and pickup, sample reviews, the style journal and a newsletter sign-up." },
+        { "title": "Find it fast", "text": "The collection page has search, sort, and filters for category, size, colour, maximum price and available sizes only, across 8 products in 6 categories and 9 colours." },
+        { "title": "Product pages that help you choose", "text": "Colour swatches, size buttons with a size guide, quantity, image zoom, save for later, and details on fit, delivery, collection, care and returns." },
+        { "title": "Shop the look", "text": "Numbered hotspots on a styled photo link each piece of the outfit, so a visitor can add the whole look or just one item." },
+        { "title": "Customer account", "text": "Eight sections (overview, orders, returns, saved pieces, addresses, profile, security, preferences) and order pages with a step-by-step timeline from 'Order placed' to 'Delivered', a tracking reference and a return request." },
+        { "title": "Store operations", "text": "Admin modules for products and variants, inventory adjustments and stock movements, imports, orders, returns, customers, promotions, content, media, reports, staff, integrations and settings." }
+      ]
+    },
+    { "type": "image", "src": "/images/projects/atelier-lane/atelier-lane-account.jpg", "caption": "The customer account overview and an order's delivery timeline" },
+    { "type": "image", "src": "/images/projects/atelier-lane/atelier-lane-discovery.jpg", "caption": "The collection with search and filters, and the shop-the-look outfit builder" },
+    {
+      "type": "stack", "label": "Stack",
+      "items": [
+        { "name": "Next.js 16", "role": "Storefront" },
+        { "name": "Express", "role": "Commerce API (/api/v1)" },
+        { "name": "PostgreSQL", "role": "Database" },
+        { "name": "Stripe", "role": "Payments & refunds" },
+        { "name": "GSAP · ScrollTrigger", "role": "Scroll motion" },
+        { "name": "Barlow · Inter", "role": "Typography" },
+        { "name": "Vercel", "role": "Storefront hosting" }
+      ]
+    },
+    {
+      "type": "metrics", "label": "Scope", "note": "PROJECT AT A GLANCE",
+      "items": [
+        { "value": "8", "suffix": "", "label": "Products in the demo catalogue" },
+        { "value": "11", "suffix": "", "label": "Homepage sections" },
+        { "value": "8", "suffix": "", "label": "Customer account sections" },
+        { "value": "12", "suffix": "", "label": "Store operations modules" }
+      ]
+    }
+  ]
+}

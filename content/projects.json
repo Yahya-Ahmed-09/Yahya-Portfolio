@@ -16,23 +16,19 @@
   "aside": "04 CASES / 2025 — 2026",
   "items": [
     {
-      "slug": "nova",
+      "slug": "flowline",
       "mode": "page",
-      "url": "https://nova-digital.example",
+      "url": "https://flowline-omega.vercel.app/",
       "number": "01",
-      "title": "NOVA",
-      "name": "Nova Digital",
-      "category": "Interactive Agency Website",
+      "title": "Flowline",
+      "name": "Flowline Plumbing & Gas",
+      "category": "Website · Concept",
       "year": "2026",
-      "stack": "Next.js · Three.js · GSAP",
-      "description": "A WebGL-driven agency site where each case study unfolds as a scroll-controlled scene.",
-      "image": "https://picsum.photos/seed/nova-card/1600/1000",
-      "accent": "77,124,254",
-      "tone": [
-        7,
-        10,
-        24
-      ]
+      "stack": "Next.js · GSAP · Vercel",
+      "description": "A calm, safety-first plumbing and gasfitting website concept: an issue chooser, a guided 3-step booking flow and honest urgent-help guidance.",
+      "image": "/images/projects/flowline/flowline-card.jpg",
+      "accent": "20,87,217",
+      "tone": [6, 18, 28]
     },
     {
       "slug": "webcoder",
@@ -65,39 +61,36 @@
       "tone": [7, 16, 13]
     },
     {
-  "slug": "ctv-forms",
-  "mode": "page",
-  "url": "",
-  "number": "04",
-  "title": "CTV FORMS",
-  "name": "CTV Forms",
-  "category": "WordPress Plugin & Add-ons",
-  "year": "2026",
-  "stack": "PHP · JavaScript · WordPress",
-  "description": "A drag-and-drop WordPress form builder with conditional logic, extended by add-ons for payments, newsletters, signatures and WooCommerce.",
-  "image": "/images/projects/ctv-forms/ctv-forms-card.jpg",
-  "accent": "79,139,255",
-  "tone": [6, 9, 20]
-},
+      "slug": "ctv-forms",
+      "mode": "page",
+      "url": "",
+      "number": "04",
+      "title": "CTV FORMS",
+      "name": "CTV Forms",
+      "category": "WordPress Plugin & Add-ons",
+      "year": "2026",
+      "stack": "PHP · JavaScript · WordPress",
+      "description": "A drag-and-drop WordPress form builder with conditional logic, extended by add-ons for payments, newsletters, signatures and WooCommerce.",
+      "image": "/images/projects/ctv-forms/ctv-forms-card.jpg",
+      "accent": "79,139,255",
+      "tone": [6, 9, 20]
+    },
     {
-      "slug": "synth",
-      "mode": "external",
-      "url": "https://synth.example",
-      "number": "05",
-      "title": "SYNTH",
-      "name": "Synth",
-      "category": "Digital Product Experience",
-      "year": "2025",
-      "stack": "Next.js · Framer Motion",
-      "description": "Launch site for a modular synthesiser with sound-reactive, interactive product views.",
-      "image": "https://picsum.photos/seed/synth-card/1600/1000",
-      "accent": "69,230,255",
-      "tone": [
-        5,
-        15,
-        19
-      ]
+      "slug": "atelier-lane",
+      "mode": "page",
+      "url": "https://atelier-lane-ruddy.vercel.app/",
+      "number": "06",
+      "title": "ATELIER LANE",
+      "name": "Atelier Lane",
+      "category": "E-commerce · Full stack",
+      "year": "2026",
+      "stack": "Next.js · Express · PostgreSQL",
+      "description": "A custom fashion e-commerce store: an editorial Next.js storefront with its own Express and PostgreSQL API for cart, checkout, accounts and store operations.",
+      "image": "/images/projects/atelier-lane/atelier-lane-card.jpg",
+      "accent": "79,93,70",
+      "tone": [17, 19, 15]
     }
+
   ],
   "ctaPage": "VIEW CASE STUDY",
   "ctaExternal": "VISIT SITE"

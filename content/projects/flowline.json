@@ -1,0 +1,79 @@
+{
+  "_help": "Case-study content for /work/flowline. Card info (title, category, year, url, accent) comes from content/projects.json. Blocks render top-to-bottom; reorder, remove or add any. Types: text, image, gallery, list, stack, metrics, quote. A block with 'label' becomes a numbered chapter in the header ticker. Images: '/images/projects/flowline-xyz.jpg' or a URL; empty = placeholder. Recommended: 4-5 images per page.",
+  "summary": "A calm, safety-first website concept for a plumbing and gasfitting business that takes visitors from 'something's wrong' to a clear next step.",
+  "meta": [
+    { "label": "PROJECT", "value": "Flowline Plumbing & Gas (concept)" },
+    { "label": "ROLE", "value": "UX/UI Design & Frontend Development" },
+    { "label": "TIMELINE", "value": "2026" },
+    { "label": "SERVICES", "value": "Web Design, UX Writing, Next.js Build" }
+  ],
+  "cover": { "src": "/images/projects/flowline/flowline-cover.jpg", "caption": "Homepage hero on desktop and mobile" },
+  "blocks": [
+    {
+      "type": "text", "label": "Overview",
+      "lead": "Flowline is a website concept for a local plumbing and gasfitting business, built around a simple truth: nobody visits a plumber's website on a good day.",
+      "paragraphs": [
+        "The site covers homes and businesses across eight services, from blocked drains and leak detection to hot water, gas appliances and commercial maintenance. It runs to 22 routes, including service pages, project stories, service areas and a dedicated booking page.",
+        "Instead of a wall of services and big promises, the homepage asks what needs sorting, points to the right service and guides the visitor into a short three-step request."
+      ]
+    },
+    { "type": "image", "src": "/images/projects/flowline/flowline-journey.jpg", "caption": "From picking the closest issue to a guided three-step request" },
+    {
+      "type": "text", "label": "Challenge", "title": "Stressful moments need calm, honest design.",
+      "paragraphs": [
+        "A burst pipe, no hot water, a smell of gas: visitors arrive stressed and usually on their phone. Most trade websites answer with stock photos, '24/7' claims and long forms that ask for everything at once.",
+        "Flowline had to feel trustworthy without overpromising. It needed to separate real emergencies from planned work, never suggest that an online form sends a plumber, and put clear safety guidance where it matters most."
+      ]
+    },
+    {
+      "type": "list", "label": "Approach", "title": "Key decisions",
+      "items": [
+        { "title": "Start with the problem", "text": "A six-option chooser (Drain, Leak, Hot water, Gasfitting, Commercial maintenance, Something else) recommends a service and links straight to a request, so nobody needs to know trade terms." },
+        { "title": "Urgent and planned, kept apart", "text": "A rust-red urgent panel sits apart from the calm blue booking path. It says plainly that attendance must be confirmed and that an online request does not dispatch a plumber." },
+        { "title": "Safety guidance built in", "text": "A 'Suspect a gas leak?' panel tells people to keep away, avoid flames and switches, and contact the emergency service from a safe place, with a link to official gas-emergency guidance. The booking form repeats the warning." },
+        { "title": "Honest by default", "text": "Photos are labelled as illustrative, sample wording is marked as not a customer review, the coverage schematic is 'not a map or coverage guarantee', and the demo form says no enquiry will be sent." },
+        { "title": "Ask a little at a time", "text": "Booking is split into three steps (your service, the details, about you) with a progress bar and a honeypot spam trap. The copy explains that availability, scope and costs are agreed before anything is confirmed." }
+      ]
+    },
+    { "type": "image", "src": "/images/projects/flowline/flowline-safety.jpg", "caption": "Urgent help with gas-leak guidance, and an honest coverage check" },
+    {
+      "type": "gallery",
+      "images": [
+        { "src": "/images/projects/flowline/flowline-mobile-1.jpg", "caption": "Mobile: the issue chooser as a 2 × 3 grid with a sticky action bar" },
+        { "src": "/images/projects/flowline/flowline-mobile-2.jpg", "caption": "Mobile: slide-in menu with Book a Service and Emergency Help" }
+      ]
+    },
+    {
+      "type": "list", "label": "Highlights", "title": "What's on the page",
+      "items": [
+        { "title": "Services by situation", "text": "Eight services in four groups (Unexpected problems, Water moving properly, Gas handled professionally, Planned improvements), shown beside a sticky, labelled photo." },
+        { "title": "A four-step process", "text": "From 'can you help?' to 'all sorted': tell us what's happening, discuss the visit and access, understand the work and costs, then complete the job and explain next steps." },
+        { "title": "Hot water & gas, explained simply", "text": "A water supply → heater → outlets diagram, clearly marked as a simplified layout and not an installation guide." },
+        { "title": "Area check", "text": "A suburb or postcode field with a three-stage schematic (your location, coverage check, visit discussed), so visitors know what happens before anyone promises a visit." },
+        { "title": "Homes, businesses and planned care", "text": "A split section for households and workplaces, maintenance plans for homeowners, property managers and businesses, three illustrative project stories and an 8-question FAQ." },
+        { "title": "Calm motion", "text": "GSAP and IntersectionObserver reveals keep the page feeling alive, and all motion is switched off when the visitor prefers reduced motion." }
+      ]
+    },
+    { "type": "image", "src": "/images/projects/flowline/flowline-services.jpg", "caption": "Services grouped by situation, and hot water & gasfitting with a simplified layout diagram" },
+    {
+      "type": "stack", "label": "Stack",
+      "items": [
+        { "name": "Next.js 16", "role": "Framework (Turbopack)" },
+        { "name": "React", "role": "UI components" },
+        { "name": "GSAP", "role": "Scroll & reveal motion" },
+        { "name": "Zod", "role": "Form validation" },
+        { "name": "Manrope · Inter", "role": "Typography" },
+        { "name": "Vercel", "role": "Hosting" }
+      ]
+    },
+    {
+      "type": "metrics", "label": "Scope", "note": "PROJECT AT A GLANCE",
+      "items": [
+        { "value": "22", "suffix": "", "label": "Routes" },
+        { "value": "8", "suffix": "", "label": "Service pages" },
+        { "value": "14", "suffix": "", "label": "Homepage sections" },
+        { "value": "3", "suffix": "", "label": "Step booking form" }
+      ]
+    }
+  ]
+}

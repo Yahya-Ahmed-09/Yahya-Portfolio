@@ -8,6 +8,6 @@
     { "id": "capabilities", "component": "Capabilities", "label": "CAPABILITIES", "scene": 4, "enabled": true },
     { "id": "process", "component": "Process", "label": "PROCESS", "scene": 5, "enabled": true },
     { "id": "stats", "component": "Stats", "label": "EXPERIENCE", "scene": 6, "enabled": true },
-    { "id": "testimonials", "component": "Testimonials", "label": "TESTIMONIALS", "scene": 7, "enabled": true }
+    { "id": "testimonials", "component": "Testimonials", "label": "TESTIMONIALS", "scene": 7, "enabled": false }
   ]
 }
