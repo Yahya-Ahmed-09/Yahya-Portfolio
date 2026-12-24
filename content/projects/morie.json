@@ -1,0 +1,78 @@
+{
+  "_help": "Case-study content for /work/morie. Card info (title, category, year, url, accent) comes from content/projects.json. Blocks render top-to-bottom; reorder, remove or add any. Types: text, image, gallery, list, stack, metrics, quote. A block with 'label' becomes a numbered chapter in the header ticker. Images: '/images/projects/morie-xyz.jpg' or a URL; empty = placeholder. Recommended: 4-5 images per page.",
+  "summary": "A soft, gift-first Shopify store for a Sydney candle brand, built on Minimog with custom sections for bouquets, collections and wholesale.",
+  "meta": [
+    { "label": "CLIENT", "value": "Morie Candles" },
+    { "label": "ROLE", "value": "Shopify Store Build & Custom Sections" },
+    { "label": "TIMELINE", "value": "2026" },
+    { "label": "SERVICES", "value": "Shopify, Theme Customisation, E-commerce UX" }
+  ],
+  "cover": { "src": "/images/projects/morie/morie-cover.jpg", "caption": "Homepage hero on desktop and mobile" },
+  "blocks": [
+    {
+      "type": "text", "label": "Overview",
+      "lead": "Morie makes handcrafted soy candles and candle bouquets in Sydney, sold online and in two stores at Westfield Penrith and Macarthur Square.",
+      "paragraphs": [
+        "I built the store on Shopify using the Minimog OS 2.0 theme, then shaped it with custom sections: a transparent header, the hero banner, icon features, a best-sellers grid, benefits, a custom footer and a wholesale registration form.",
+        "The catalogue covers 113 products across 21 collections, from candle bouquets and floral candles to warmers, wax melts, diffusers, room sprays and seasonal gifts."
+      ]
+    },
+    { "type": "image", "src": "/images/projects/morie/morie-shopping.jpg", "caption": "The product page buy box and the cart drawer" },
+    {
+      "type": "text", "label": "Challenge", "title": "Selling a gift, not just a candle.",
+      "paragraphs": [
+        "Most Morie customers are buying for someone else, often for a birthday, Mother's Day or an anniversary. The store needed to feel as considered as the packaging, and make gifting easy: a card with the order, clear delivery thresholds, flexible payment and the option to collect in store.",
+        "It also had to serve two audiences: shoppers buying one bouquet, and businesses looking to stock Morie wholesale."
+      ]
+    },
+    {
+      "type": "list", "label": "Approach", "title": "Key decisions",
+      "items": [
+        { "title": "Lead with the gift", "text": "The homepage opens on 'The Art of Thoughtful Gifting', followed by free shipping, Afterpay and customer proof, then straight into the best-selling gifts." },
+        { "title": "Add-ons at the point of decision", "text": "Product pages offer a greetings card add-on next to quantity, Add to cart and Shop Pay, with in-store pickup availability and accepted payment methods right below." },
+        { "title": "A cart that nudges, gently", "text": "The cart drawer confirms each add, shows progress towards free shipping over $99 and keeps the note and coupon fields one tap away." },
+        { "title": "Write it once per collection", "text": "A collection content block, like 'The Candle Bouquet Collection Experience', appears on every product in that collection, so the story stays consistent without editing each product." },
+        { "title": "A door for wholesale", "text": "A dedicated registration page collects name, email, phone, company, business address, city and postcode for stockist enquiries." }
+      ]
+    },
+    { "type": "image", "src": "/images/projects/morie/morie-collections.jpg", "caption": "A collection page with sidebar filters and the homepage's most-loved collections" },
+    {
+      "type": "gallery",
+      "images": [
+        { "src": "/images/projects/morie/morie-mobile-1.jpg", "caption": "Mobile: best-selling gifts and the sticky bottom bar" },
+        { "src": "/images/projects/morie/morie-mobile-2.jpg", "caption": "Mobile: product photos with wishlist and zoom" }
+      ]
+    },
+    {
+      "type": "list", "label": "Highlights", "title": "What's in the store",
+      "items": [
+        { "title": "Navigation", "text": "Dropdown menus for Candles and Home & Living, plus Celebration Favors, Xmas, Best Sellers, Wholesale and About, with a sticky bottom bar on mobile for home, collections, cart and search." },
+        { "title": "Collection pages", "text": "A collection header with a gifting line, a sidebar listing every collection, sorting, and a switch between list view and 2 to 5 product columns." },
+        { "title": "Product pages", "text": "Image thumbnails, wishlist, a description tab with 'Why you'll love it', 'Perfect for' and the scent profile, the collection story, product reviews and a satisfaction guarantee." },
+        { "title": "Trust and retention", "text": "Free-shipping and offer messages in the announcement bar, Afterpay, a Google reviews carousel, a sign-up offer and the 'Join the Morie Gift List' newsletter." },
+        { "title": "Brand feel", "text": "IvyPresto Display headings with Afacad body text, soft blush and cream backgrounds and warm product photography throughout." }
+      ]
+    },
+    { "type": "image", "src": "/images/projects/morie/morie-content.jpg", "caption": "The collection story block and the wholesale registration form" },
+    {
+      "type": "stack", "label": "Stack",
+      "items": [
+        { "name": "Shopify", "role": "E-commerce platform" },
+        { "name": "Minimog OS 2.0", "role": "Theme (v3.5.0)" },
+        { "name": "Liquid", "role": "Custom sections" },
+        { "name": "Shop Pay · Afterpay", "role": "Payments" },
+        { "name": "Klaviyo", "role": "Email sign-ups" },
+        { "name": "IvyPresto · Afacad", "role": "Typography" }
+      ]
+    },
+    {
+      "type": "metrics", "label": "Scope", "note": "PROJECT AT A GLANCE",
+      "items": [
+        { "value": "113", "suffix": "", "label": "Products" },
+        { "value": "21", "suffix": "", "label": "Collections" },
+        { "value": "8", "suffix": "", "label": "Homepage sections" },
+        { "value": "2", "suffix": "", "label": "Sydney retail stores" }
+      ]
+    }
+  ]
+}

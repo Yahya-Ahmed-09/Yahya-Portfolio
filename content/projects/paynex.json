@@ -1,0 +1,81 @@
+{
+  "_help": "Case-study content for /work/paynex. Card info (title, category, year, url, accent) comes from content/projects.json. Blocks render top-to-bottom; reorder, remove or add any. Types: text, image, gallery, list, stack, metrics, quote. A block with 'label' becomes a numbered chapter in the header ticker. Images: '/images/projects/paynex-xyz.jpg' or a URL; empty = placeholder. Recommended: 4-5 images per page.",
+  "summary": "A point-of-sale and inventory system I designed and built in Laravel: barcode checkout, printed receipts, live stock, and sales and staff reports.",
+  "meta": [
+    { "label": "CLIENT", "value": "Paynex (own product)" },
+    { "label": "ROLE", "value": "Product Design & Full-Stack Development" },
+    { "label": "TIMELINE", "value": "2026" },
+    { "label": "SERVICES", "value": "Laravel, POS & Inventory, Reporting, Barcode Labels" }
+  ],
+  "cover": { "src": "/images/projects/paynex/paynex-cover.jpg", "caption": "The dashboard on desktop and the New Sale screen on mobile" },
+  "blocks": [
+    {
+      "type": "text", "label": "Overview",
+      "lead": "Paynex is my own point-of-sale product for retail shops. It runs the counter, the stock room and the books from one login.",
+      "paragraphs": [
+        "I designed and built it end to end in Laravel 12 on PHP 8.2. It has nine modules: dashboard, new sale, sales history, products, categories, reports, staff report, staff and settings.",
+        "It is built around how shops in Pakistan get paid, with cash, card, Easypaisa, JazzCash and credit all at the till. Currency, timezone, receipt text, logo and colours are all settings, so the same build can be set up for a different shop."
+      ]
+    },
+    { "type": "image", "src": "/images/projects/paynex/paynex-checkout.jpg", "caption": "The New Sale screen and a printed receipt" },
+    {
+      "type": "text", "label": "Challenge", "title": "Fast at the counter, clear for the owner.",
+      "paragraphs": [
+        "The person at the till needs to add items, take payment and hand over a receipt in seconds, by typing or by scanning a barcode. Without a working cart, every sale slows the queue.",
+        "The owner needs the other side: what sold today, what is running low, which payment methods came in and how each cashier is doing, without counting shelves or adding up slips at closing."
+      ]
+    },
+    {
+      "type": "list", "label": "Approach", "title": "Key decisions",
+      "items": [
+        { "title": "One search box for everything", "text": "The New Sale screen searches by name or barcode with live suggestions showing price and stock. Pressing Enter adds the exact match, and fast keystrokes from a barcode scanner are detected so suggestions don't flash while scanning." },
+        { "title": "The bill works itself out", "text": "Quantities, a discount in rupees, the total and the change to return all update as you type. The amount-received field shows for cash payments and is hidden for JazzCash." },
+        { "title": "One sale updates every screen", "text": "Completing a sale saves the invoice, takes the items out of stock and feeds the dashboard, sales report and staff report. Nothing has to be entered twice." },
+        { "title": "Barcodes without extra software", "text": "Each product gets a barcode drawn in the browser. Print one label from the products list, or a full sheet with 2 to 6 labels per row in three sizes, and print it or save it as a PDF." },
+        { "title": "Owner and cashier", "text": "Staff accounts have an owner or cashier role. Products, categories, reports, staff and settings sit in a separate owner panel in the sidebar." }
+      ]
+    },
+    { "type": "image", "src": "/images/projects/paynex/paynex-flow.jpg", "caption": "Three test sales and the screens they updated" },
+    {
+      "type": "gallery",
+      "images": [
+        { "src": "/images/projects/paynex/paynex-mobile-1.jpg", "caption": "Mobile: cart and bill summary" },
+        { "src": "/images/projects/paynex/paynex-mobile-2.jpg", "caption": "Mobile: the dashboard" }
+      ]
+    },
+    {
+      "type": "list", "label": "Highlights", "title": "What's in the system",
+      "items": [
+        { "title": "Dashboard", "text": "Today's and this month's sales, total products and low-stock alerts, a 7-day sales chart, top sellers this month, recent sales and a low-stock table." },
+        { "title": "Receipts and sales history", "text": "Every invoice has a print-ready receipt with the shop details, customer, cashier, items, discount, payment and change. Sales history filters by date, customer and payment method, and any receipt can be viewed or printed again." },
+        { "title": "Products and categories", "text": "Search by name or barcode, filter by category or low stock, and import or export both lists as CSV. Products have a sale and purchase price, a unit (pcs, kg, g, ltr, ml, box, dz), opening stock and their own low-stock level." },
+        { "title": "Reports", "text": "Pick any date range for total revenue, transactions, discount given and average sale, with a daily chart, a payment-method breakdown and top-selling products. The staff report shows revenue, transactions, discounts and payment mix per staff member. Both export to CSV." },
+        { "title": "Settings", "text": "Shop name, address, phone, currency symbol, timezone and receipt footer. Choose a text, logo or combined receipt header, upload a logo and favicon, set the colours with six presets and a live preview, and configure SMTP email with a test send." }
+      ]
+    },
+    { "type": "image", "src": "/images/projects/paynex/paynex-inventory.jpg", "caption": "Products with barcodes and the printable label sheet" },
+    { "type": "image", "src": "/images/projects/paynex/paynex-reports.jpg", "caption": "The sales report and the staff performance report" },
+    { "type": "image", "src": "/images/projects/paynex/paynex-team.jpg", "caption": "Sales history and adding a staff member" },
+    { "type": "image", "src": "/images/projects/paynex/paynex-settings.jpg", "caption": "Shop settings and the colour theme" },
+    {
+      "type": "stack", "label": "Stack",
+      "items": [
+        { "name": "Laravel 12", "role": "Application framework" },
+        { "name": "PHP 8.2", "role": "Backend" },
+        { "name": "Chart.js 4", "role": "Dashboard and report charts" },
+        { "name": "JsBarcode", "role": "Barcodes and label sheets" },
+        { "name": "Vanilla JS", "role": "POS cart and live search" },
+        { "name": "Custom CSS", "role": "Themeable interface" }
+      ]
+    },
+    {
+      "type": "metrics", "label": "Scope", "note": "PROJECT AT A GLANCE",
+      "items": [
+        { "value": "9", "suffix": "", "label": "Modules" },
+        { "value": "5", "suffix": "", "label": "Payment methods" },
+        { "value": "2", "suffix": "", "label": "User roles" },
+        { "value": "6", "suffix": "", "label": "Theme presets" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "_help": "Case-study content for /work/mazerep. Card info (title, category, year, url, accent) comes from content/projects.json. Blocks render top-to-bottom; reorder, remove or add any. Types: text, image, gallery, list, stack, metrics, quote. A block with 'label' becomes a numbered chapter in the header ticker. Images: '/images/projects/mazerep-xyz.jpg' or a URL; empty = placeholder. Recommended: 4-5 images per page.",
+  "summary": "A full WordPress website for a boutique Melbourne property manager, powered by a custom property listings plugin built from scratch.",
+  "meta": [
+    { "label": "CLIENT", "value": "Maze Real Estate" },
+    { "label": "ROLE", "value": "Website Build & Plugin Development" },
+    { "label": "TIMELINE", "value": "2026" },
+    { "label": "SERVICES", "value": "WordPress, Custom Plugin, Listings UX" }
+  ],
+  "cover": { "src": "/images/projects/mazerep/mazerep-cover.jpg", "caption": "The leased properties page on desktop and a listing card on mobile" },
+  "blocks": [
+    {
+      "type": "text", "label": "Overview",
+      "lead": "Maze Real Estate is a boutique property management agency in Melbourne. I built the whole website, and the property listings plugin that runs every rental on it.",
+      "paragraphs": [
+        "The site is built on WordPress with the Salient theme and WPBakery: a homepage, about, services, emergency contacts, contact and links to the PropertyMe portals for rental providers and renters.",
+        "The listings side is my own plugin, Alena Property Listings (v1.9.1). It handles everything from adding a property in the admin to searching, filtering and enquiring on the front end, and currently manages 85 listings across For Lease, Leased and Sale."
+      ]
+    },
+    { "type": "image", "src": "/images/projects/mazerep/mazerep-listings.jpg", "caption": "Filtered search results and a property page" },
+    {
+      "type": "text", "label": "Challenge", "title": "Listings that the agency can run on its own.",
+      "paragraphs": [
+        "Off-the-shelf real estate plugins are either too generic or tied to a paid feed. The agency needed listings that matched the brand, showed its track record of leased homes, and could be managed by the team without a developer.",
+        "That meant a proper listing editor, clean URLs that follow a property's status, search that works across dozens of suburbs, and enquiries that land somewhere the team can see them."
+      ]
+    },
+    {
+      "type": "list", "label": "Approach", "title": "Key decisions",
+      "items": [
+        { "title": "A real listing editor", "text": "Each property has a tabbed editor (Listing Details, Property Details, Features, Images & Copy, Inspections) with status, rent per week and month, bond, availability, address, rooms, feature checklists, lead and dual agents, video and tour links, floorplans and a drag-to-reorder gallery." },
+        { "title": "Search without page reloads", "text": "The filter bar searches by keyword, suburb, property type, category and bedrooms over AJAX. Results, count and sort update in place, and the filters stay in the URL so a search can be shared or bookmarked." },
+        { "title": "Status drives the URL", "text": "In Display Pages the team picks which page shows For Lease, Leased and Sale listings. A property's address follows its status, and when the status changes the old link redirects to the new one." },
+        { "title": "Shortcodes anywhere", "text": "Six shortcodes, with options for status, limit, columns, sort, filters and pagination, let the team drop a grid, a status page or a full property layout into any page, including WPBakery and Elementor." },
+        { "title": "Enquiries the team can see", "text": "Every property page ends with an enquiry form that sends the property with the message, checks a honeypot field for spam bots and stores each enquiry in the WordPress admin." }
+      ]
+    },
+    { "type": "image", "src": "/images/projects/mazerep/mazerep-admin.jpg", "caption": "The properties admin and the tabbed listing editor" },
+    {
+      "type": "gallery",
+      "images": [
+        { "src": "/images/projects/mazerep/mazerep-mobile-1.jpg", "caption": "Mobile: stacked filters, results count and sort" },
+        { "src": "/images/projects/mazerep/mazerep-mobile-2.jpg", "caption": "Mobile: the property gallery with thumbnails and status tags" }
+      ]
+    },
+    {
+      "type": "list", "label": "Highlights", "title": "What the plugin does",
+      "items": [
+        { "title": "Listing cards", "text": "Status badges, category and type tags, weekly rent with the monthly figure, beds, baths and parking, and the leased date on leased homes." },
+        { "title": "Sorting and pagination", "text": "Sort by newest or oldest, rent high to low or low to high, most bedrooms or address A to Z, with numbered pagination. Leased listings default to the most recently leased first." },
+        { "title": "Property pages", "text": "A gallery with arrows, a photo counter, a thumbnail strip and a full-size lightbox, then a summary card with price, bond and an enquiry button, the description, availability details and the agent contact cards." },
+        { "title": "Organised admin", "text": "Custom columns for status, rent and beds/baths in the properties list, plus taxonomies for property types, suburbs and categories, and separate screens for agents and enquiries." },
+        { "title": "A track record on show", "text": "81 leased homes stay published as proof of the agency's work, searchable by suburb and size like the live listings." }
+      ]
+    },
+    { "type": "image", "src": "/images/projects/mazerep/mazerep-property.jpg", "caption": "The property gallery and the enquiry form" },
+    { "type": "image", "src": "/images/projects/mazerep/mazerep-shortcodes.jpg", "caption": "The shortcode library and the Display Pages settings" },
+    {
+      "type": "stack", "label": "Stack",
+      "items": [
+        { "name": "WordPress", "role": "CMS" },
+        { "name": "Salient · WPBakery", "role": "Theme & page builder" },
+        { "name": "Alena Property Listings", "role": "Custom plugin (PHP, JS)" },
+        { "name": "AJAX", "role": "Live search, filters & sort" },
+        { "name": "AIOSEO", "role": "SEO" },
+        { "name": "Playfair Display · Montserrat", "role": "Typography" }
+      ]
+    },
+    {
+      "type": "metrics", "label": "Scope", "note": "PROJECT AT A GLANCE",
+      "items": [
+        { "value": "85", "suffix": "", "label": "Listings managed" },
+        { "value": "34", "suffix": "", "label": "Suburbs in the filter" },
+        { "value": "6", "suffix": "", "label": "Shortcodes" },
+        { "value": "5", "suffix": "", "label": "Listing editor tabs" }
+      ]
+    }
+  ]
+}

@@ -89,7 +89,53 @@
       "image": "/images/projects/atelier-lane/atelier-lane-card.jpg",
       "accent": "79,93,70",
       "tone": [17, 19, 15]
+    },
+    {
+      "slug": "mazerep",
+      "mode": "page",
+      "url": "https://mazerep.com.au/",
+      "number": "07",
+      "title": "Maze Real Estate",
+      "name": "Maze Real Estate",
+      "category": "WordPress · Custom Plugin",
+      "year": "2026",
+      "stack": "WordPress · Salient · Custom plugin",
+      "description": "A full WordPress site for a boutique Melbourne property manager, with a custom listings plugin for AJAX search, status-based URLs, enquiries and a tabbed listing editor.",
+      "image": "/images/projects/mazerep/mazerep-card.jpg",
+      "accent": "194,88,43",
+      "tone": [14, 11, 10]
+    },
+    {
+      "slug": "morie",
+      "mode": "page",
+      "url": "https://morie.com.au/",
+      "number": "08",
+      "title": "Morie Candles",
+      "name": "Morie Candles",
+      "category": "Shopify · E-commerce",
+      "year": "2026",
+      "stack": "Shopify · Minimog · Liquid",
+      "description": "A gift-first Shopify store for a Sydney candle brand: custom Minimog sections, product add-ons, a free-shipping cart drawer and a wholesale registration page.",
+      "image": "/images/projects/morie/morie-card.jpg",
+      "accent": "214,98,124",
+      "tone": [18, 10, 12]
+    }, 
+    {
+      "slug": "paynex",
+      "mode": "page",
+      "url": "",
+      "number": "09",
+      "title": "Paynex",
+      "name": "Paynex POS",
+      "category": "Laravel · POS & Inventory",
+      "year": "2026",
+      "stack": "Laravel · PHP · Chart.js",
+      "description": "My own point-of-sale product: barcode checkout, printed receipts, live stock, label sheets, and sales and staff reports, built in Laravel 12.",
+      "image": "/images/projects/paynex/paynex-card.jpg",
+      "accent": "66,214,164",
+      "tone": [8, 14, 12]
     }
+
 
   ],
   "ctaPage": "VIEW CASE STUDY",

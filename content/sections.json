@@ -2,12 +2,54 @@
   "_help": "Order = order on the page. Set enabled:false to hide a section. 'scene' (0-7) picks the 3D particle formation + camera pose for that section: 1 about, 2 work, 3 toolkit, 4 capabilities, 5 process, 6 stats, 7 testimonials.",
   "intro": { "label": "INTRO", "scene": 0 },
   "sections": [
-    { "id": "about", "component": "About", "label": "ABOUT", "scene": 1, "enabled": true },
-    { "id": "work", "component": "Work", "label": "SELECTED WORK", "scene": 2, "enabled": true },
-    { "id": "skills", "component": "Toolkit", "label": "TOOLKIT", "scene": 3, "enabled": true },
-    { "id": "capabilities", "component": "Capabilities", "label": "CAPABILITIES", "scene": 4, "enabled": true },
-    { "id": "process", "component": "Process", "label": "PROCESS", "scene": 5, "enabled": true },
-    { "id": "stats", "component": "Stats", "label": "EXPERIENCE", "scene": 6, "enabled": true },
-    { "id": "testimonials", "component": "Testimonials", "label": "TESTIMONIALS", "scene": 7, "enabled": false }
+    {
+      "id": "about",
+      "component": "About",
+      "label": "ABOUT",
+      "scene": 1,
+      "enabled": true
+    },
+    {
+      "id": "work",
+      "component": "Work",
+      "label": "SELECTED WORK",
+      "scene": 2,
+      "enabled": true
+    },
+    {
+      "id": "skills",
+      "component": "Toolkit",
+      "label": "TOOLKIT",
+      "scene": 3,
+      "enabled": true
+    },
+    {
+      "id": "capabilities",
+      "component": "Capabilities",
+      "label": "CAPABILITIES",
+      "scene": 4,
+      "enabled": true
+    },
+    {
+      "id": "process",
+      "component": "Process",
+      "label": "PROCESS",
+      "scene": 5,
+      "enabled": true
+    },
+    {
+      "id": "stats",
+      "component": "Stats",
+      "label": "EXPERIENCE",
+      "scene": 6,
+      "enabled": true
+    },
+    {
+      "id": "testimonials",
+      "component": "Testimonials",
+      "label": "TESTIMONIALS",
+      "scene": 7,
+      "enabled": false
+    }
   ]
 }
