@@ -1,4 +1,5 @@
 'use client';
+import { useRef } from 'react';
 import toolkit from '@/content/toolkit.json';
 import { useStore } from '@/lib/store';
 import { scrollToProgress } from '@/lib/engine';
@@ -9,10 +10,58 @@ const pad2 = (n) => String(n).padStart(2, '0');
 
 // Pinned 3D drum of tools (one wheel tick = one tool) with a live readout card.
 export default function ToolkitDesktop({ num, sectionId }) {
+  const drag = useRef(null), suppressClick = useRef(false);
   const short = useStore((s) => s.short), skill = useStore((s) => s.skill), auto = useStore((s) => s.autoSkill);
   const items = toolkit.items, n = items.length, ang = 360 / n, rad = (0.55 / Math.tan(Math.PI / n)).toFixed(3);
   const lit = Math.min(n - 1, skill >= 0 ? skill : auto), cur = items[lit], group = toolkit.groups[cur.group] || { label: '' };
   const goSkill = (i) => scrollToProgress(sectionId, (i + 0.5) / n, 1.3);
+  const onDragStart = (e) => {
+    if (e.button !== 0 || !e.isPrimary) return;
+    const section = document.getElementById(sectionId);
+    if (!section) return;
+    const span = Math.max(1, section.offsetHeight - window.innerHeight);
+    const progress = Math.min(1, Math.max(0, -section.getBoundingClientRect().top / span));
+    drag.current = { y: e.clientY, progress, span, moved: false, pointerId: e.pointerId, target: e.currentTarget };
+    window.addEventListener('pointermove', onDragMove);
+    window.addEventListener('pointerup', onDragEnd);
+    window.addEventListener('pointercancel', onDragCancel);
+  };
+  const onDragMove = (e) => {
+    if (!drag.current || e.pointerId !== drag.current.pointerId) return;
+    const delta = drag.current.y - e.clientY;
+    if (Math.abs(delta) > 3 && !drag.current.moved) {
+      drag.current.moved = true;
+      drag.current.target.style.cursor = 'grabbing';
+    }
+    if (!drag.current.moved) return;
+    e.preventDefault();
+    const progress = Math.min(1, Math.max(0, drag.current.progress + delta / drag.current.span));
+    scrollToProgress(sectionId, progress, 0.08);
+  };
+  const onDragEnd = (e) => {
+    if (!drag.current || e.pointerId !== drag.current.pointerId) return;
+    if (drag.current) suppressClick.current = drag.current.moved;
+    drag.current.target.style.cursor = 'grab';
+    drag.current = null;
+    window.removeEventListener('pointermove', onDragMove);
+    window.removeEventListener('pointerup', onDragEnd);
+    window.removeEventListener('pointercancel', onDragCancel);
+  };
+  const onDragCancel = (e) => {
+    if (!drag.current || e.pointerId !== drag.current.pointerId) return;
+    drag.current.target.style.cursor = 'grab';
+    drag.current = null;
+    suppressClick.current = false;
+    window.removeEventListener('pointermove', onDragMove);
+    window.removeEventListener('pointerup', onDragEnd);
+    window.removeEventListener('pointercancel', onDragCancel);
+  };
+  const onClickCapture = (e) => {
+    if (!suppressClick.current) return;
+    suppressClick.current = false;
+    e.preventDefault();
+    e.stopPropagation();
+  };
   const drumFont = 'clamp(30px,min(5.6vw,9vh),104px)';
 
   return (
@@ -39,7 +88,7 @@ export default function ToolkitDesktop({ num, sectionId }) {
         </div>
 
         {/* Drum */}
-        <div style={{ position: 'relative', perspective: 1100, display: 'flex', alignItems: 'center', WebkitMaskImage: 'linear-gradient(transparent, #000 18%, #000 82%, transparent)', maskImage: 'linear-gradient(transparent, #000 18%, #000 82%, transparent)', borderTop: '1px solid rgba(245,245,242,0.08)', borderBottom: '1px solid rgba(245,245,242,0.08)' }}>
+        <div onPointerDown={onDragStart} onClickCapture={onClickCapture} style={{ position: 'relative', perspective: 1100, display: 'flex', alignItems: 'center', WebkitMaskImage: 'linear-gradient(transparent, #000 18%, #000 82%, transparent)', maskImage: 'linear-gradient(transparent, #000 18%, #000 82%, transparent)', borderTop: '1px solid rgba(245,245,242,0.08)', borderBottom: '1px solid rgba(245,245,242,0.08)', cursor: 'grab', userSelect: 'none', touchAction: 'none' }}>
           <span style={{ position: 'absolute', left: 0, right: 0, top: '50%', height: '1.15em', marginTop: '-0.6em', fontSize: drumFont, borderTop: '1px solid rgba(77,124,254,0.35)', borderBottom: '1px solid rgba(77,124,254,0.35)', pointerEvents: 'none', display: 'block' }} />
           <div data-ref="drum" style={{ position: 'relative', width: '100%', height: '1.1em', fontFamily: 'var(--display)', fontWeight: 600, fontSize: drumFont, letterSpacing: '-0.035em', transformStyle: 'preserve-3d', willChange: 'transform' }}>
             {items.map((it, i) => (
